@@ -1,0 +1,38 @@
+{
+  "id": "9fcfbb8a-49b7-4e22-a654-12be4a405752",
+  "template": "app-nolayers",
+  "versions": {
+    "AbpFramework": "9.0.1",
+    "AbpStudio": "0.9.15",
+    "TargetDotnetFramework": "net9.0"
+  },
+  "modules": {
+    "SmartOrdering.BackOffice": {
+      "path": "SmartOrdering.BackOffice.abpmdl"
+    }
+  },
+  "runProfiles": {
+    "Default": {
+      "path": "etc/run-profiles/Default.abprun.json"
+    }
+  },
+  "options": {
+    "httpRequests": {
+      "ignoredUrls": [
+        "^/metrics$"
+      ]
+    }
+  },
+  "creatingStudioConfiguration": {
+    "template": "app-nolayers",
+    "createdAbpStudioVersion": "0.9.15",
+    "multiTenancy": "true",
+    "uiFramework": "mvc",
+    "databaseProvider": "ef",
+    "databaseManagementSystem": "sqlserver",
+    "theme": "basic",
+    "themeStyle": "",
+    "publicWebsite": "",
+    "socialLogin": ""
+  }
+}

@@ -1,0 +1,48 @@
+﻿@page
+@using Microsoft.AspNetCore.Authorization
+@using Microsoft.AspNetCore.Mvc.Localization
+@using SmartOrdering.BackOffice.Menus
+@using SmartOrdering.Localization
+@using Volo.Abp.AspNetCore.Mvc.UI.Bootstrap.TagHelpers.Alert
+@using Volo.Abp.AspNetCore.Mvc.UI.Bundling.TagHelpers
+@using Volo.Abp.AspNetCore.Mvc.UI.Layout
+@model SmartOrdering.BackOffice.Pages.Reports.Demos.IndexModel
+@inject IHtmlLocalizer<SmartOrderingResource> LSO
+@inject IHtmlLocalizer<BackOfficeResource> L
+@inject IAuthorizationService Authorization
+@inject IPageLayout PageLayout
+@{
+    PageLayout.Content.Title = L["Demo"].Value;
+    PageLayout.Content.BreadCrumb.Add(L["Menu:Reports"].Value);
+    PageLayout.Content.MenuItemName = BackOfficeMenus.Reports;
+    var bundleName = GetType().FullName;
+}
+@* *@
+@* @section VendorStyles { *@
+@*     <!-- ABP and Vendor CSS --> *@
+@*     <link rel="stylesheet" href="~/libs/bootstrap-daterangepicker/daterangepicker.css"> *@
+@* } *@
+@* *@
+
+@section VendorScripts { 
+    <!-- ABP and Vendor Scripts --> 
+    @*  <script src="~/assets/vendor/libs/chartjs/chartjs.js"></script>  *@
+ }
+
+@section PageStyles {
+    <abp-style-bundle name="@bundleName-vendor">
+        <abp-style src="/Pages/Reports/Demos/Index.css" />
+    </abp-style-bundle>
+}
+
+@section PageScripts {
+    <abp-script-bundle name="@bundleName">
+        <abp-script src="/client-proxies/app-proxy.js" />
+        <abp-script src="/Pages/Reports/Demos/Index.js" />
+    </abp-script-bundle>
+}
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+<h2>Báo cáo SmartOrdering</h2>
+<p>Nhấn vào nút dưới đây để tải báo cáo PDF:</p>
+<a href="/Reports/Demo/GenerateReport" target="_blank" class="btn btn-primary">Tải Báo Cáo</a>

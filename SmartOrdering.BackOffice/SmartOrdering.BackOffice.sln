@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "core", "core", "{D00C06CC-4406-40F5-9231-356ACEBAE740}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "bo", "bo", "{D8B64FE3-CA26-4EED-886F-DBD324B885BF}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "modules", "modules", "{41728D4F-5D19-4AAE-8F56-288914E40858}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartOrdering.BackOffice", "src\SmartOrdering.BackOffice\SmartOrdering.BackOffice.csproj", "{26C82D75-68A8-4786-891D-8632D3F7D266}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartOrdering.HttpApi.Client", "..\..\smart-ordering-tw-core\src\src\SmartOrdering.HttpApi.Client\SmartOrdering.HttpApi.Client.csproj", "{A16F7D27-E4A7-4A11-8908-D4864EC4001E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartOrdering.AspNetCore.Mvc.UI.Theme.Basic", "..\..\smart-ordering-tw-modules\SmartOrdering.AspNetCore.Mvc.UI.Theme.Basic\SmartOrdering.AspNetCore.Mvc.UI.Theme.Basic.csproj", "{E31F757F-9466-4CAA-B8C8-099A9734B6DC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{26C82D75-68A8-4786-891D-8632D3F7D266}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{26C82D75-68A8-4786-891D-8632D3F7D266}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{26C82D75-68A8-4786-891D-8632D3F7D266}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{26C82D75-68A8-4786-891D-8632D3F7D266}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A16F7D27-E4A7-4A11-8908-D4864EC4001E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A16F7D27-E4A7-4A11-8908-D4864EC4001E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A16F7D27-E4A7-4A11-8908-D4864EC4001E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A16F7D27-E4A7-4A11-8908-D4864EC4001E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E31F757F-9466-4CAA-B8C8-099A9734B6DC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E31F757F-9466-4CAA-B8C8-099A9734B6DC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E31F757F-9466-4CAA-B8C8-099A9734B6DC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E31F757F-9466-4CAA-B8C8-099A9734B6DC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{26C82D75-68A8-4786-891D-8632D3F7D266} = {D8B64FE3-CA26-4EED-886F-DBD324B885BF}
+		{A16F7D27-E4A7-4A11-8908-D4864EC4001E} = {D00C06CC-4406-40F5-9231-356ACEBAE740}
+		{E31F757F-9466-4CAA-B8C8-099A9734B6DC} = {41728D4F-5D19-4AAE-8F56-288914E40858}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {63E2660C-C1D9-4768-90FD-289F36581842}
+	EndGlobalSection
+EndGlobal

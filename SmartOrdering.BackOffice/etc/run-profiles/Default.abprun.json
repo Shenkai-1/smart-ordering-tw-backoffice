@@ -1,0 +1,12 @@
+﻿{
+  "applications": {
+    "SmartOrdering.BackOffice": {
+      "type": "dotnet-project",
+      "launchUrl": "https://localhost:44306",
+      "path": "../../SmartOrdering.BackOffice/SmartOrdering.BackOffice.csproj",
+      "execution": {
+        "order": 0
+      }
+    }
+  }
+}
